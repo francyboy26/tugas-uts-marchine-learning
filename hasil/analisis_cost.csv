@@ -1,0 +1,5 @@
+Model,TP,TN,FP (Cost=1),FN (Cost=10),Total_Cost,Avg_Cost_Per_Pasien
+Decision Tree,4659,5274,1662,2134,23002,1.6754
+Gradient Boosting,4639,5368,1568,2154,23108,1.6832
+Random Forest,4613,5413,1523,2180,23323,1.6988
+Logistic Regression,4471,5431,1505,2322,24725,1.8009

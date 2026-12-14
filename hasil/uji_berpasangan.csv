@@ -1,0 +1,4 @@
+Model_Utama,Model_Pembanding,McNemar_Stat,p_value,Signifikan_0.05
+Random Forest,Logistic Regression,16.4089,5.1e-05,Ya
+Random Forest,Decision Tree,11.0931,0.000867,Ya
+Random Forest,Gradient Boosting,0.7414,0.389207,Tidak
